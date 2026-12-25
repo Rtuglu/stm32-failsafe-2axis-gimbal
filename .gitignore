@@ -1,0 +1,16 @@
+# STM32CubeIDE derleme çıktıları ve geçici dosyalar
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
+.settings/
+.mxproject
+*.bak
